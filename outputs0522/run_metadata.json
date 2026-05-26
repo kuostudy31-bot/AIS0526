@@ -1,0 +1,11 @@
+{
+  "data_dir": "/Users/cherry/学习/研究生/LIVE/4/AIS LIVE0516/AIS LIVE/data",
+  "professor_factor_dir": "/Users/cherry/学习/研究生/LIVE/4/兴证因子下载结果",
+  "professor_factor_count": 4,
+  "start": "2016-01-01",
+  "end": "2025-11-30",
+  "universe_size": 300,
+  "train_months": 36,
+  "n_panel_rows": 35400,
+  "n_months": 118
+}

@@ -1,0 +1,5 @@
+factor,signal_col,style,direction,description,source_path,raw_date_min,raw_date_max,monthly_rows,monthly_coverage,panel_coverage,panel_months
+BP_LR,prof_BP_LR_signal,价值,降序,股东权益合计(不含少数股东权益)_最新财报 / 总市值,/Users/cherry/学习/研究生/LIVE/4/兴证因子下载结果/BP_LR.parquet,2008-01-02,2026-05-15,500016,1.0,0.9999152542372881,118.0
+EP_TTM,prof_EP_TTM_signal,价值,降序,净利润(不含少数股东损益)_TTM / 总市值,/Users/cherry/学习/研究生/LIVE/4/兴证因子下载结果/EP_TTM.parquet,2008-01-02,2026-05-15,486648,1.0,0.9985310734463276,118.0
+OCFP_TTM,prof_OCFP_TTM_signal,价值,降序,经营活动产生的现金流量净额_TTM / 总市值,/Users/cherry/学习/研究生/LIVE/4/兴证因子下载结果/OCFP_TTM.parquet,2008-01-02,2026-05-15,499471,1.0,0.999774011299435,118.0
+ROE_FY0,prof_ROE_FY0_signal,质量,降序,一致预期净利润_FY0 / 股东权益合计_最新财报,/Users/cherry/学习/研究生/LIVE/4/兴证因子下载结果/ROE_FY0.parquet,2008-01-02,2026-05-15,289030,1.0,0.8798870056497176,118.0

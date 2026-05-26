@@ -1,0 +1,26 @@
+factor,mean_rank_ic,icir_annualized,win_rate,n_months,label,style,direction
+bias_20d,0.0105,0.2,0.4958,119,20D Price Bias,Reversal,smaller better (sign flipped)
+illiq_20d,-0.0162,-0.41,0.4622,119,Amihud Illiquidity 20D,Liquidity,larger better
+ivff_20d,0.0676,1.26,0.6387,119,Idiosync. Vol (FF) 20D,Volatility,smaller better (sign flipped)
+maxreturn_20d,0.0487,0.92,0.5966,119,Max Return 20D,Lottery,smaller better (sign flipped)
+rtn_1d,-0.0207,-0.44,0.4538,119,1D Return (Momentum),Momentum,larger better
+realized_skew_60d,0.0286,0.78,0.6134,119,Realized Skewness 60D,Skewness,smaller better (sign flipped)
+turnover_20d_avg,0.0767,1.16,0.6471,119,Avg Turnover 20D,Liquidity,smaller better (sign flipped)
+turnover_close_corr,0.0477,1.15,0.6387,119,Turnover-Close Corr 20D,Liquidity,smaller better (sign flipped)
+vol_20d_cv,0.0375,1.1,0.605,119,Volatility CV 20D,Volatility,smaller better (sign flipped)
+gmm_mean,0.0435,1.7,0.7059,119,GMM Mean,Alternative,larger better
+nos_gs,0.0309,0.65,0.5378,119,NOS GS,Alternative,larger better
+real_skew,0.0198,0.73,0.5126,119,Realized Skew,Skewness,larger better
+cutvol_entropy,0.0003,0.01,0.4958,119,CutVol Entropy,Volatility,larger better
+flash_crash_prob,0.0093,0.32,0.521,119,Flash Crash Prob,Risk,larger better
+gmm_meandif,0.0353,1.29,0.6807,119,GMM Mean Dif,Alternative,larger better
+te_v2r,0.0223,0.55,0.5798,119,TE V2R,Alternative,larger better
+vol_entropy,0.0149,0.67,0.5714,119,Vol Entropy,Volatility,larger better
+vol_maxmean,0.0316,0.82,0.5714,119,Vol Max/Mean,Volatility,larger better
+vsa_ratio,0.0084,0.21,0.521,119,VSA Ratio,Alternative,larger better
+buy_sell_flow_5d,0.2992,7.59,0.9832,119,Buy-Sell Flow 5D,Flow,larger better
+close2max_240d,0.4157,6.19,0.9328,119,Close/MaxClose 240D,Reversal,smaller better (sign flipped)
+ivr_20d,0.1358,2.72,0.8235,119,IV Rank 20D,Volatility,larger better
+realized_kurt_60d,0.0172,0.43,0.5462,119,Realized Kurtosis 60D,Lottery,smaller better (sign flipped)
+realized_vol_60d,0.0194,0.25,0.4874,119,Realized Volatility 60D,Volatility,larger better
+rv_umd,0.3939,11.69,0.9916,119,RV UMD,Alternative,smaller better (sign flipped)
